@@ -17,11 +17,11 @@
 		"npm": ">=11.19.1"
 	},
 	"dependencies": {
-		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.6",
-		"astro": "^7.4.13",
+		"@astrojs/rss": "^4.0.20",
+		"@astrojs/sitemap": "^3.7.7",
+		"astro": "^7.4.14",
 		"astro-broken-links-checker": "^1.1.0",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
 		"@astrojs/check": "^0.9.12",
