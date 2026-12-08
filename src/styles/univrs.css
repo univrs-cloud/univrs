@@ -1754,7 +1754,7 @@ a {
 }
 
 .page-intro {
-	padding-block: clamp(3.5rem, 8vw, 6.5rem) clamp(2.5rem, 5vw, 4rem);
+	padding-block: clamp(2rem, 4vw, 3rem) clamp(2.5rem, 5vw, 4rem);
 }
 
 .page-intro .label {
