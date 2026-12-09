@@ -20,7 +20,7 @@
 		"@astrojs/rss": "^4.0.20",
 		"@astrojs/sitemap": "^3.7.7",
 		"astro": "^7.4.14",
-		"astro-broken-links-checker": "^1.1.0",
+		"astro-broken-links-checker": "^2.0.0",
 		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
